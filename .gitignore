@@ -1,0 +1,11 @@
+.env
+.env.local
+*.db
+*_ids.json
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+*.log
+leads.jsonl
